@@ -1,1 +1,7 @@
-Welcome to the ZWaveNodeMatrix wiki!
+![ZWNM Logo](img/img_zwnmLogo.png)
+
+The ZWave Node Matrix plugin creates a visual representation of an Indigo
+Z-Wave network by plotting each devices's neighbor list onto a scatter plot.
+
+The ZWave Node Matrix plugin does not require Internet access to function;
+however, the plugin update checker will not function without access.

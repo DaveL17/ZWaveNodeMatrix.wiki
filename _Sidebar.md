@@ -11,6 +11,7 @@ forum
 [installation](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/installation)  
 [menu items](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/menu_items)  
 [requirements](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/requirements)  
+[sample images](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/sample_images)  
 [scripting](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/scripting)  
 [triggers](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/triggers)  
 [testimonials](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/testimonials)  
