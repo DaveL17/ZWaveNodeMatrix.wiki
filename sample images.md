@@ -1,7 +1,7 @@
 ![Samplo Matrix](img/img_sample_image.png)
 
 #### How to Decode the Matrix
-Here is how to understand the final image.
+Here is how to understand the image above.
 
 - *No Node 1*  
 Nodes are plotted on the x axis, and you'll notice that there is no node
