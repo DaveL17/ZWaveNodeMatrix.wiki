@@ -1,0 +1,1 @@
+There are no unusual dependencies or requirements to use the plugin.
