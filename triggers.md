@@ -1,0 +1,1 @@
+There are currently no triggers associated with the plugin.
