@@ -6,7 +6,7 @@
 [devices](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/devices)  
 [download](https://github.com/DaveL17/ZWaveNodeMatrix/releases)  
 [feature requests](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/features_and_bugs)  
-[forum](http://forums.indigodomo.com/viewforum.php?f=262)
+[forum](http://forums.indigodomo.com/viewforum.php?f=262)  
 [faqs](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/installation)  
 [menu items](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/menu_items)  
