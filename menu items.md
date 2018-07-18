@@ -25,3 +25,6 @@ all plugin settings are located.
 
 - *About Z-Wave Node Matrix*  
 Selecting this option will open the Indigo forum for the plugin.
+
+- *Refresh Matrix*  
+Selecting this option will cause the matrix to be redrawn.
