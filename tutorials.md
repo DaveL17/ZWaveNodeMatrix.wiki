@@ -32,4 +32,4 @@ download the photos and toggle through them 1 by 1.
 
 ![Samplo Matrix](img/img_neighbors_3.png)
 
-Now my network is clean as a whistle.  No dead negihbors or lost nodes.
+Now my network is clean as a whistle.  No dead neighbors or lost nodes.
