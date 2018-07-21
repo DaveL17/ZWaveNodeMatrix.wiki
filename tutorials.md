@@ -31,3 +31,5 @@ next time they wake up to communicate. If you want to easily see the contrast,
 download the photos and toggle through them 1 by 1. 
 
 ![Samplo Matrix](img/img_neighbors_3.png)
+
+Now my network is clean as a whistle.  No dead negihbors or lost nodes.
