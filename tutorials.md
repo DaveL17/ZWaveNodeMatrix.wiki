@@ -28,7 +28,7 @@ The third step was to run a network optimization through Indigo. The following
 matrix is the final product after all three stesp were completed. In this stage, 
 Indigo will queue commands to battery-powered devices so you can reach them the 
 next time they wake up to communicate. If you want to easily see the contrast, 
-download the photos and toggle through them 1 by 1. 
+download the photos and toggle through them 1 by 1.
 
 ![Samplo Matrix](img/img_neighbors_3.png)
 
