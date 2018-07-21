@@ -22,6 +22,6 @@ Once that was done, I built a new matrix.
 - *After Optimization*  
 The third step was to run a network optimization through Indigo. The following 
 matrix is the final product after all three stesp were completed. If you want 
-to easily see the contrast, download the photos and toggle through them 1 by 1.
+to easily see the contrast, download the photos and toggle through them 1 by 1. 
 
 ![Samplo Matrix](img/img_neighbors_3.png)
