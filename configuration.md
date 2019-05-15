@@ -1,4 +1,4 @@
-![Plugin Configuration Dialog](img/img_pluginConfigDialog.png)
+![Plugin Configuration Dialog](img/img_plugin_config_dialog.png)
 
 - *Image Location*  
 Enter the desired path for the location of the image that is generated 
@@ -31,7 +31,7 @@ The font size used for the image labels.
 The DPI that will be used to generate the image.
 
 - *Override Image Size*  
-If desired, you can override the default image size with dimenstions of
+If desired, you can override the default image size with dimensions of
 your choosing.
 
 - *Foreground Color*  
@@ -65,7 +65,7 @@ devices are deleted from Indigo.)
 If checked, the plugin will plot each device with itself as a neighbor.
 
 - *Color*  
-The color to use for "self as nedigbor" nodes.
+The color to use for "self as neighbor" nodes.
 
 - *Battery Devices*  
 If desired, battery devices can be plotted with a different color to 
@@ -78,7 +78,7 @@ The color to use for battery nodes.
 If desired, devices with invalid neighbors will be highlighted. This can
 happen when a device is deleted, but its corresponding ID still appears
 in another device's neighbor list.  This can help identify devices that
-should be re-synched to remove invalid neighbors.
+should be re-synced to remove invalid neighbors.
 
 - *Color*  
 The color to use for invalid neighbors.

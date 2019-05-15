@@ -1,4 +1,4 @@
-![Plugin Menu Items](img/img_pluginMenuItems.png)
+![Plugin Menu Items](img/img_plugin_menu_items.png)
 
 - *Enable/Disable*  
 Select this option to enable or disable the plugin.

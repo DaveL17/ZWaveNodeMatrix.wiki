@@ -1,4 +1,4 @@
-![Samplo Matrix](img/img_sample_image.png)
+![Sample Matrix](img/img_sample_image.png)
 
 #### How to Decode the Matrix
 Here is how to understand the image above.
