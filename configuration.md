@@ -9,14 +9,14 @@ will be available in the control page editor.
 The text of the title for the matrix.
 
 - *X Label*  
-The label for the x axis.
+The label for the x-axis.
 
 - *X Label Rotate*
-If desired, the labels on the x axis can be rotated. Enter the degrees to
+If desired, the labels on the x-axis can be rotated. Enter the degrees to
 rotate the text.
 
 - *Y Label*  
-The label for the y axis.
+The label for the y-axis.
 
 - *Font*  
 The font that will be used for the image.

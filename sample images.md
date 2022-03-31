@@ -4,16 +4,16 @@
 Here is how to understand the image above.
 
 - *No Node 1*  
-Nodes are plotted on the x axis, and you'll notice that there is no node
+Nodes are plotted on the x-axis, and you'll notice that there is no node
 number 1 shown on the axis.
 
 - *No Node*
 Looking at the key, you can see that missing nodes are plotted in green. If
-you look at the y axis, node 26 is highlighted in green. If you then look at
-the x axis, you'll see that there is no node 26 plotted. This means that
+you look at the y-axis, node 26 is highlighted in green. If you then look at
+the x-axis, you'll see that there is no node 26 plotted. This means that
 there is no node 26, and yet several devices include node 26 in their
-neighbor list.  This is often helpful in identifying devices that are in
-need of a re-sync (to eliminate stale nodes from the list).
+neighbor list. This is often helpful in identifying devices that 
+need to be re-synced (to eliminate stale nodes from the list).
 
 - *lost (7)*  
 The chart highlights nodes that have not communicated with the Indigo

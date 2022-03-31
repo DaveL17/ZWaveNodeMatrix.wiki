@@ -17,7 +17,7 @@ there is no longer a  valid node associated with those addresses.
 I went through each of my Indigo Z-Wave devices in turn and did a full re-sync.
 Once that was done, I built a new matrix. This got rid of all the dead node 
 references (nodes that no longer exist that are in neighbor lists). Note that I 
-didn't re-sync node 31 because that would require getting up on a ladder and I 
+didn't re-sync node 31 because that would require getting up on a ladder, and I 
 was too lazy for that. That's why node 29 still shows up after the re-sync 
 process. But never fear because the next stage will take care of that.
 
@@ -26,7 +26,7 @@ process. But never fear because the next stage will take care of that.
 - *After Optimization*  
 The third step was to run a network optimization through Indigo. The following 
 matrix is the final product after all three steps were completed. In this stage, 
-Indigo will queue commands to battery-powered devices so you can reach them the 
+Indigo will queue commands to battery-powered devices, so you can reach them the 
 next time they wake up to communicate. If you want to easily see the contrast, 
 download the photos and toggle through them 1 by 1.
 
