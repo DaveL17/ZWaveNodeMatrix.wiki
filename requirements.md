@@ -1,11 +1,11 @@
 There are no unusual dependencies or requirements to use the plugin.
 
-| Resource | Version                                                                                           |
-|:--------:|---------------------------------------------------------------------------------------------------|
-|  Indigo  | The plugin currently requires Indigo 2022. Versions prior to 2022.x are available on GitHub.      |
-| Internet | The plugin requires Internet access.                                                              |                                                              
-|  macOS   | The plugin requires the minimum macOS version required by Indigo, and no versions prior to 10.13. |
-|  Python  | The plugin requires v3.10.                                                                        |
+| Resource | Version                                                                                              |
+|:--------:|------------------------------------------------------------------------------------------------------|
+|  Indigo  | The plugin currently requires Indigo 2022.1+. Legacy versions of the plugin are available on GitHub. |
+| Internet | The plugin does not require Internet access.                                                        |                                                              
+|  macOS   | High Sierra (10.13) or later. While earlier versions of macOS may work, they are not guaranteed.     |
+|  Python  | The plugin requires Python v3.10.                                                                    |
 
 #### Framework
 The framework of the entire plugin as it relates to Indigo is very 
