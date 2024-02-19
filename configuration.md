@@ -29,7 +29,10 @@ The font size used for the image labels.
 The DPI that will be used to generate the image.
 
 #### _**Override Image Size**_  
-If desired, you can override the default image size with dimensions of your choosing.
+If desired, you can override the default image size with dimensions of your choosing. The default size if this box is
+unchecked is 640px x 480px. If you override the default size enter values for height and width -- the values will be
+multiplied by the DPI value set above. For example a height of 8 and a width of 10 (with 100 DPI), would result in an 
+image 800 x 1000.
 
 #### _**Foreground Color**_  
 The color of the plot area.
