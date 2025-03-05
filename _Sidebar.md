@@ -8,7 +8,7 @@
 [forum](http://forums.indigodomo.com/viewforum.php?f=262)  
 [frequently asked questions](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/installation)  
-[menu items](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/menu_items)  
+[menu items](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/menu-items)  
 [privacy](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/privacy)  
 [requirements](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/requirements)  
 [sample images](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/sample_images)  
