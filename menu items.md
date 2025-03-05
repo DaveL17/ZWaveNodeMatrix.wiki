@@ -27,5 +27,8 @@ Select this option to obtain a copy of the Indigo Plugin ID which is `com.fogber
 #### _**About Z-Wave Node Matrix**_  
 Selecting this option will open this wiki.
 
+#### _**Print Neighbor List**_  
+Selecting this option will cause a report of all Z-Wave nodes and their neighbors to be sent to the Indigo events log.
+
 #### _**Refresh Matrix**_  
 Selecting this option will cause the matrix to be redrawn.

@@ -80,10 +80,10 @@ re-synced to remove invalid neighbors.
 The color to use for invalid neighbors.
 
 #### _**Missing Neighbor 1**_  
-If desired, devices that do not include node 1 (the controller) as a neighbor.
+If desired, devices that do not include node 1 (the controller) as a neighbor.  **(This filter was removed in v2025.1.0)**
 
 #### _**Color**_  
-The color to use for devices with no node 1.
+The color to use for devices with no node 1.  **(This filter was removed in v2025.1.0)**
 
 #### _**Lost Devices**_  
 If desired, you can highlight devices that have not recently communicated with the server.
