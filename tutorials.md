@@ -4,9 +4,9 @@ Here is one way to use the matrix:
 *Starting Point*   
 Generate your first matrix. As the starting point, you can see what you'll need to address.  For me:
 
-- Nodes 34 and 36 (along the X axis) are lost -- they haven't communicated in at least 7 days. - 2, 6, 13, 26 and 29
-(along the Y axis) are listed in the neighbors list, but there is no longer a  valid node associated with those
-addresses. - None of my nodes show node 1 as a neighbor, but I don't care about that.
+- Nodes 34 and 36 (along the X axis) are lost -- they haven't communicated in at least 7 days.
+- 2, 6, 13, 26 and 29 (along the Y axis) are listed in the neighbor list, but there is no longer a valid node associated with those addresses.
+- None of my nodes show node 1 as a neighbor, but I don't care about that.
 
 ![Sample Matrix](img/img_neighbors_1.png)
 

@@ -9,6 +9,6 @@
   4) A version of the debug log showing what was happening when the error occurred.
 
   I will do my best to help you use the plugin, but I can only commit to providing support for the plugin itself; I 
-  can not commit to providing support for difficulties accessing third-party resources, the accuracy of your data or 
+  cannot commit to providing support for difficulties accessing third-party resources, the accuracy of your data or 
   other concerns external to the plugin. I would suggest that you post questions to the forum as other users may be 
   able to help where I may be unable to and benefit from answers provided.

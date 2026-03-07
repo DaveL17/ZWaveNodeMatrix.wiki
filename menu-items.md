@@ -19,7 +19,7 @@ interactive Python shell. This is best left to advanced users.
 Select this option to open the plugin configuration dialog. This is where all plugin settings are located.
 
 #### _**Show in Plugin Store...**_  
-Select this option to navigate to the Indigo Plugin store page for the ZWave Node Matrix plugin.
+Select this option to navigate to the Indigo Plugin store page for the Z-Wave Node Matrix plugin.
 
 #### _**Copy Plugin ID...**_  
 Select this option to obtain a copy of the Indigo Plugin ID which is `com.fogbert.indigoplugin.nodeMatrix`

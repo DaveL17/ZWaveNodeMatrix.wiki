@@ -34,8 +34,8 @@ unchecked is 640px x 480px. If you override the default size enter values for he
 multiplied by the DPI value set above. For example, a height of 8 and a width of 10 (with 100 DPI), would result in an 
 image 800px x 1000px.
 
-#### _**Foreground Color**_  
-The color of the plot area.
+#### _**Foreground Color**_
+The color used for axis spines, tick marks, and label text.
 
 #### _**Background Color**_  
 The color of the background area.
@@ -71,19 +71,13 @@ If desired, battery devices can be plotted with a different color to differentia
 #### _**Color**_  
 The color to use for battery nodes.
 
-#### _**Invalid Neighbors**_  
-If desired, devices with invalid neighbors will be highlighted. This can happen when a device is deleted, but its
-corresponding ID still appears in another device's neighbor list.  This can help identify devices that should be
-re-synced to remove invalid neighbors.
+#### _**Invalid Neighbors**_
+If desired, neighbor addresses that have no corresponding active Indigo device will be highlighted on the Y-axis. This
+can happen when a device is deleted but its node ID still appears in another device's neighbor list. This can help
+identify devices that should be re-synced to clear stale neighbor references.
 
 #### _**Color**_  
 The color to use for invalid neighbors.
-
-#### _**Missing Neighbor 1**_  
-If desired, devices that do not include node 1 (the controller) as a neighbor.  **(This filter was removed in v2025.1.0)**
-
-#### _**Color**_  
-The color to use for devices with no node 1.  **(This filter was removed in v2025.1.0)**
 
 #### _**Lost Devices**_  
 If desired, you can highlight devices that have not recently communicated with the server.
