@@ -43,6 +43,34 @@ The color of the background area.
 #### _**Node Marker**_  
 There are several markers to choose from. Select the desired marker from the dropdown list.
 
+| Marker | Name |
+|--------|------|
+| `.` | Point |
+| `,` | Pixel |
+| `o` | Circle |
+| `s` | Square |
+| `D` | Diamond |
+| `d` | Diamond (Thin) |
+| `p` | Pentagon |
+| `h` | Hexagon 1 |
+| `H` | Hexagon 2 |
+| `8` | Octagon |
+| `*` | Star |
+| `+` | Plus |
+| `P` | Plus (filled) |
+| `x` | X |
+| `X` | X (filled) |
+| `^` | Triangle Up (filled) |
+| `v` | Triangle Down (filled) |
+| `<` | Triangle Left (filled) |
+| `>` | Triangle Right (filled) |
+| `2` | Triangle Up (unfilled) |
+| `1` | Triangle Down (unfilled) |
+| `3` | Triangle Left (unfilled) |
+| `4` | Triangle Right (unfilled) |
+| `\|` | Vertical Line |
+| `_` | Horizontal Line |
+
 #### _**Node Color**_  
 The color to use for the standard node markers in the image.
 
