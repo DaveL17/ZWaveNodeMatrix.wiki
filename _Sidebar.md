@@ -14,5 +14,4 @@
 [sample images](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/sample-images)
 [scripting](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/scripting)
 [triggers](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/triggers)
-[testimonials](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/testimonials)
 [tutorials](https://github.com/DaveL17/ZWaveNodeMatrix/wiki/tutorials)
